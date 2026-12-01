@@ -119,7 +119,7 @@ services:
   # Redis 8.10 — cache, sessions and queue backend
   # -------------------------------------------------------------------------
   redis:
-    image: redis:8.10-alpine
+    image: redis:8.12-alpine
     restart: unless-stopped
     command: ["redis-server", "--appendonly", "yes"]
     ports:
